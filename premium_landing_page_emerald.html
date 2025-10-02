@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Landing Page Cepat - Emerald</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Menggunakan font Inter untuk tampilan profesional */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Latar belakang abu-abu terang */
+        }
+        /* [EDIT DI SINI] MENGATUR WARNA UTAMA TEMPLATE: HIJAU EMERALD */
+        .primary-color { background-color: #047857; } /* bg-emerald-700 */
+        .primary-text { color: #047857; } /* text-emerald-700 */
+        .primary-hover { background-color: #065f46; } /* hover:bg-emerald-800 */
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGASI BAR -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- LOGO/NAMA BRAND (EDIT TEKS INI) -->
+            <a href="#" class="text-2xl font-bold text-gray-800 tracking-wider">
+                Template<span class="primary-text">Pro</span>
+            </a>
+            <!-- MENU NAVIGASI (LINK SMOOTH SCROLL) -->
+            <nav class="space-x-6 hidden md:flex">
+                <a href="#fitur" class="text-gray-600 hover:text-emerald-700 transition duration-300">Fitur</a>
+                <a href="#testimoni" class="text-gray-600 hover:text-emerald-700 transition duration-300">Ulasan</a>
+                <a href="#kontak" class="py-2 px-4 primary-color text-white font-semibold rounded-lg shadow-md primary-hover transition duration-300">Dapatkan</a>
+            </nav>
+            <button class="md:hidden text-gray-800 hover:text-emerald-700 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION - HEADLINE UTAMA -->
+    <section class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-10">
+            <!-- KONTEN KIRI (EDIT HEADLINE DAN DESKRIPSI) -->
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Template <span class="primary-text">Satu Halaman</span> Terbaik Untuk Semua Bisnis.
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    Desain responsif, super cepat, dan mudah diedit—cocok untuk *launching* produk atau jasa Anda.
+                </p>
+                <!-- TOMBOL CTA (CALL TO ACTION) - EDIT LINK DAN TEKS -->
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#kontak" class="py-3 px-8 primary-color text-white font-bold rounded-xl shadow-lg primary-hover transition duration-300 transform hover:scale-105">
+                        Dapatkan Template Sekarang
+                    </a>
+                    <a href="#fitur" class="py-3 px-8 border border-gray-300 text-gray-800 font-bold rounded-xl shadow-md hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                        Lihat Fitur Utama
+                    </a>
+                </div>
+            </div>
+            <!-- GAMBAR KANAN - GANTI LINK GAMBAR DI SINI -->
+            <div class="md:w-1/2 mt-10 md:mt-0">
+                <img src="https://placehold.co/600x400/047857/ffffff?text=Professional+Template" alt="Ilustrasi Template Profesional" class="rounded-2xl shadow-2xl w-full h-auto object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN LAYANAN/FITUR -->
+    <section id="fitur" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">Mengapa Template Ini Layak Anda Beli?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- KARTU FITUR 1 (EDIT TEKS DAN IKON) -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-emerald-100 hover:shadow-xl transition duration-300">
+                    <div class="primary-text mb-4 inline-block p-3 bg-emerald-100 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2z"/><line x1="12" x2="12" y1="17" y2="21"/><line x1="8" x2="16" y1="21" y2="21"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">100% Mobile Friendly</h3>
+                    <p class="text-gray-500">Tata letak yang sempurna di semua ukuran layar, dari HP kecil hingga monitor besar.</p>
+                </div>
+                <!-- KARTU FITUR 2 (EDIT TEKS DAN IKON) -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-emerald-100 hover:shadow-xl transition duration-300">
+                    <div class="primary-text mb-4 inline-block p-3 bg-emerald-100 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Kecepatan Loading Tinggi</h3>
+                    <p class="text-gray-500">Kode yang minimalis dan bersih memastikan template dimuat dengan sangat cepat.</p>
+                </div>
+                <!-- KARTU FITUR 3 (EDIT TEKS DAN IKON) -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-emerald-100 hover:shadow-xl transition duration-300">
+                    <div class="primary-text mb-4 inline-block p-3 bg-emerald-100 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Kustomisasi Mudah</h3>
+                    <p class="text-gray-500">Cukup ganti kode Hex di `<style>` untuk mengubah skema warna template.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- BAGIAN TESTIMONI -->
+    <section id="testimoni" class="py-16 md:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">Ulasan Pembeli Template</h2>
+            
+            <!-- KARTU TESTIMONI (EDIT KUTIPAN DAN INFORMASI KLIEN) -->
+            <div class="bg-emerald-50 p-8 md:p-12 rounded-2xl shadow-xl border-t-4 border-emerald-700">
+                <blockquote class="text-xl italic text-gray-700 leading-relaxed">
+                    "Kodenya sangat bersih dan mudah diedit, bahkan untuk saya yang baru belajar HTML. Saya bisa mengubah warna utama dalam 3 menit. Template terbaik!"
+                </blockquote>
+                <div class="mt-6 flex justify-center items-center">
+                    <img class="w-12 h-12 rounded-full object-cover mr-4" src="https://placehold.co/100x100/1f2937/ffffff?text=A" alt="Avatar Pembeli">
+                    <div>
+                        <p class="font-semibold text-gray-800">Pembeli Template A.</p>
+                        <p class="text-sm text-emerald-700">Freelancer Web Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN CTA AKHIR / KONTAK -->
+    <section id="kontak" class="py-16 md:py-24 primary-color">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Siap Menggunakan Template Ini?</h2>
+            <p class="text-xl text-emerald-200 mb-8">Unduh dan langsung pakai. Kustomisasi minimal, hasil maksimal.</p>
+            
+            <!-- FORMULIR KONTAK (PERLU DITENTUKAN OLEH PEMBELI) -->
+            <form action="#" method="POST" class="bg-white p-6 rounded-xl shadow-2xl space-y-4">
+                <input type="text" placeholder="Nama Lengkap" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-emerald-700 focus:border-emerald-700">
+                <input type="email" placeholder="Email Aktif" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-emerald-700 focus:border-emerald-700">
+                <textarea placeholder="Komentar Anda" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-emerald-700 focus:border-emerald-700"></textarea>
+                <button type="submit" class="w-full py-3 primary-color text-white font-bold rounded-lg shadow-lg primary-hover transition duration-300">
+                    Kirim Pesan
+                </button>
+            </form>
+
+            <p class="mt-6 text-emerald-200 text-sm">Template ini dirancang untuk konversi tinggi.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <!-- EDIT TAHUN DAN NAMA TEMPLATE DI SINI -->
+            <p>&copy; 2025 Template Cepat. Hak Cipta Dilindungi Undang-Undang.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT UNTUK SMOOTH SCROLL -->
+    <script>
+        // Membuat navigasi ke bagian tertentu lebih halus
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
